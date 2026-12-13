@@ -1,0 +1,38 @@
+:root {
+    /* Brand Colors */
+    --color-primary: #102B38;
+    --color-secondary: #1E3D4B;
+    --color-accent: #C5A46D;
+
+    /* Light Theme */
+    --color-background: #FFFFFF;
+    --color-surface: #F4F3EF;
+    --color-text: #172A33;
+    --color-muted: #78838A;
+
+    /* Typography */
+    --font-primary: 'Manrope', sans-serif;
+    --font-heading: 'Playfair Display', serif;
+
+    /* Layout */
+    --container-width: 1440px;
+    --section-spacing: 120px;
+
+    /* Borders */
+    --border-color: rgba(16, 43, 56, 0.12);
+    --border-radius: 8px;
+
+    /* Effects */
+    --transition: 0.35s ease;
+    --shadow-soft: 0 10px 40px rgba(0, 0, 0, 0.06);
+}
+
+/* Dark Theme */
+[data-theme="dark"] {
+    --color-background: #0B1920;
+    --color-surface: #122630;
+    --color-text: #F5F3EE;
+    --color-muted: #A5B0B5;
+    --border-color: rgba(255, 255, 255, 0.12);
+    --shadow-soft: 0 10px 40px rgba(0, 0, 0, 0.2);
+}
