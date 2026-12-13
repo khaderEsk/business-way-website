@@ -72,7 +72,7 @@ function Navbar({ theme, onToggleTheme }: NavbarProps) {
                         <small>HOLDING GROUP</small>
                     </div>
 
-                    {navLinks.map((link, index) => (
+                    {navLinks.map((link) => (
                         <a
                             href={link.href}
                             key={link.label}
