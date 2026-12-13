@@ -10,6 +10,7 @@ type Company = {
     image: string;
     style: string;
     accent: string;
+    view: string;
 };
 
 
