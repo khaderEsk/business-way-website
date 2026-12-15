@@ -3,7 +3,6 @@ import {
     ArrowUpRight,
     ArrowDown,
     Building2,
-    TrendingUp,
     Globe2,
 } from "lucide-react";
 
