@@ -77,18 +77,6 @@ const companies: Company[] = [
         view: "#"
     },
     {
-        number: "06",
-        name: "KASSOUMEH EXCHANGE",
-        category: "FINANCIAL SERVICES",
-        description:
-            "Financial exchange and remittance services focused on supporting transactions and financial connectivity.",
-        image:
-            "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=1400&q=85",
-        style: "finance",
-        accent: "Financial Connectivity",
-        view: "#"
-    },
-    {
         number: "07",
         name: "LEX INTERNATIONAL",
         category: "LEGAL CONSULTANCY",
@@ -204,7 +192,7 @@ export default function OurCompanies() {
                     </div>
                 </div>
 
-                <div className="companies-featured">
+                <div className="companies-grid">
                     <CompanyCard company={companies[0]} index={0} />
                     <CompanyCard company={companies[1]} index={1} />
                 </div>
