@@ -195,10 +195,11 @@ export default function OurCompanies() {
                 <div className="companies-grid">
                     <CompanyCard company={companies[0]} index={0} />
                     <CompanyCard company={companies[1]} index={1} />
+                    <CompanyCard company={companies[2]} index={2} />
                 </div>
 
                 <div className="companies-grid">
-                    {companies.slice(2).map((company, index) => (
+                    {companies.slice(3).map((company, index) => (
                         <CompanyCard
                             key={company.number}
                             company={company}
