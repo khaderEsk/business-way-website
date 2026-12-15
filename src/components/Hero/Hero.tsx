@@ -11,7 +11,6 @@ import "./Hero.css";
 
 const indicators = [
     { value: "2025", label: "Year Established", icon: Building2 },
-    { value: "1.35B", label: "Trade Value", icon: TrendingUp },
     { value: "300+", label: "Employees", icon: Globe2 },
 ];
 

@@ -5,7 +5,6 @@ import "./About.css";
 const stats = [
     { value: "2025", label: "Year Established" },
     { value: "300+", label: "Dedicated Employees" },
-    { value: "1.35B+", label: "Trade Value" },
     { value: "8+", label: "Business Ventures" },
 ];
 
@@ -184,7 +183,7 @@ export default function About() {
                             Through strategic investment, strong leadership
                             and an integrated business ecosystem, we connect
                             expertise and opportunities across logistics,
-                            transportation, tourism, healthcare, legal
+                            transportation, tourism, legal
                             services and international trade.
                         </p>
 
