@@ -77,7 +77,7 @@ const companies: Company[] = [
         view: "#"
     },
     {
-        number: "07",
+        number: "06",
         name: "LEX INTERNATIONAL",
         category: "LEGAL CONSULTANCY",
         description:
