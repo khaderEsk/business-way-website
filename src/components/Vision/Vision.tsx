@@ -81,7 +81,7 @@ export default function Vision() {
         <div className="vision-showcase vision-reveal">
           <img
             className="vision-main-image"
-            src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=2000&q=90"
+            src="/images/hero-background1.jpg"
             alt="Modern global city architecture"
           />
 

@@ -35,7 +35,7 @@ const companies: Company[] = [
         description:
             "International freight operations supported by strategic partnerships and an extensive network across global markets.",
         image:
-            "https://images.unsplash.com/photo-1494412519320-aa613dfb7738?auto=format&fit=crop&w=1400&q=85",
+            "/images/companies/GSH.jpeg",
         style: "cargo",
         accent: "Worldwide Freight",
         view: "#"
@@ -47,7 +47,7 @@ const companies: Company[] = [
         description:
             "Integrated cargo and logistics capabilities designed to support the movement of goods across borders.",
         image:
-            "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1400&q=85",
+            "/images/companies/qcargo.jpeg",
         style: "qcargo",
         accent: "Connected Supply Chains",
         view: "#"
@@ -71,7 +71,7 @@ const companies: Company[] = [
         description:
             "Integrated travel, tourism and aviation solutions connecting people, businesses and destinations worldwide.",
         image:
-            "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1400&q=85",
+            "/images/companies/stargate.png",
         style: "stargate",
         accent: "Connecting the World",
         view: "#"
@@ -83,7 +83,7 @@ const companies: Company[] = [
         description:
             "Professional legal consultancy and international legal services supporting businesses and commercial operations.",
         image:
-            "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1400&q=85",
+            "/images/companies/lex.png",
         style: "legal",
         accent: "Trusted Legal Expertise",
         view: "https://www.lexlawfirms.com/en",
